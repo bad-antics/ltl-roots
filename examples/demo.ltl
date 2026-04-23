@@ -1,0 +1,10 @@
+// examples/demo.ltl — runnable demo for ltl_roots
+
+import std::io
+use ltl_roots as lib
+
+fn main() {
+    io::println("ltl_roots demo starting...")
+    let result = lib::main() |> io::inspect()
+    io::println("demo complete")
+}
